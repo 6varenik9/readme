@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">RegistrationApp</string>
+
+    <!-- Activity titles -->
+    <string name="title_registration">Регистрация</string>
+    <string name="title_profile">Профиль пользователя</string>
+    <string name="title_study">Учебная информация</string>
+
+    <!-- Hints -->
+    <string name="hint_email">Email</string>
+    <string name="hint_firstname">Имя</string>
+    <string name="hint_lastname">Фамилия</string>
+    <string name="hint_course">Курс (номер)</string>
+    <string name="hint_specialty">Специальность</string>
+    <string name="hint_group">Номер группы</string>
+
+    <!-- Buttons -->
+    <string name="btn_registration">Registration</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_study_info">Ввести учебную информацию</string>
+    <string name="btn_ok">OK</string>
+
+    <!-- Labels -->
+    <string name="label_fullname">Имя и фамилия:</string>
+    <string name="label_email">Email:</string>
+
+    <!-- Errors -->
+    <string name="error_empty_email">Введите email</string>
+    <string name="error_empty_firstname">Введите имя</string>
+    <string name="error_empty_lastname">Введите фамилию</string>
+    <string name="error_empty_course">Введите курс</string>
+    <string name="error_empty_specialty">Введите специальность</string>
+    <string name="error_empty_group">Введите номер группы</string>
+
+    <!-- Study info format -->
+    <string name="study_info_format">Курс: %1$s | Специальность: %2$s | Группа: %3$s</string>
+</resources>
